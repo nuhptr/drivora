@@ -1,27 +1,25 @@
 {
    "compilerOptions": {
-      "target": "es5",
-      "lib": ["dom", "dom.iterable", "esnext"],
-      "allowJs": true,
-      "skipLibCheck": true,
+      "target": "ES2022",
+      "lib": ["DOM", "DOM.Iterable", "ES2023"],
+      "module": "ESNext",
+      "moduleResolution": "bundler",
+      "jsx": "react-jsx",
       "strict": true,
       "noEmit": true,
-      "esModuleInterop": true,
-      "module": "esnext",
-      "moduleResolution": "bundler",
-      "resolveJsonModule": true,
+      "skipLibCheck": true,
       "isolatedModules": true,
-      "jsx": "preserve",
-      "incremental": true,
-      "plugins": [
-         {
-            "name": "next"
-         }
-      ],
+      "resolveJsonModule": true,
+      "verbatimModuleSyntax": true,
+      "noUnusedLocals": true,
+      "noUnusedParameters": true,
+      "types": ["@rsbuild/core/types"],
       "paths": {
-         "@/*": ["./*"]
+         "@models/*": ["./src/models/*"],
+         "@viewmodels/*": ["./src/viewmodels/*"],
+         "@views/*": ["./src/views/*"],
+         "@styles/*": ["./src/styles/*"]
       }
    },
-   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-   "exclude": ["node_modules"]
+   "include": ["src", "rsbuild.config.ts"]
 }

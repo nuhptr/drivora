@@ -1,0 +1,55 @@
+/* Token desain: palet brand + token semantik coss ui yang dipetakan ke sana. */
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+   --font-sans: "Manrope", sans-serif;
+
+   --color-black-100: #2b2c35;
+   --color-primary-blue: #2b59ff;
+   --color-primary-blue-100: #f5f8ff;
+   --color-secondary-orange: #f79761;
+   --color-light-white: rgb(59 60 152 / 0.03);
+   --color-light-white-100: rgb(59 60 152 / 0.02);
+   --color-grey: #747a88;
+}
+
+:root {
+   --background: var(--color-white);
+   --foreground: var(--color-gray-900);
+   --popover: var(--color-white);
+   --popover-foreground: var(--color-gray-900);
+   --primary: var(--color-primary-blue);
+   --primary-foreground: var(--color-white);
+   --secondary: var(--color-primary-blue-100);
+   --secondary-foreground: var(--color-black-100);
+   --muted: var(--color-gray-100);
+   --muted-foreground: var(--color-grey);
+   --accent: var(--color-primary-blue);
+   --accent-foreground: var(--color-white);
+   --destructive: var(--color-red-500);
+   --destructive-foreground: var(--color-red-700);
+   --border: var(--color-gray-200);
+   --input: var(--color-gray-200);
+   --ring: var(--color-primary-blue);
+}
+
+@theme inline {
+   --color-background: var(--background);
+   --color-foreground: var(--foreground);
+   --color-popover: var(--popover);
+   --color-popover-foreground: var(--popover-foreground);
+   --color-primary: var(--primary);
+   --color-primary-foreground: var(--primary-foreground);
+   --color-secondary: var(--secondary);
+   --color-secondary-foreground: var(--secondary-foreground);
+   --color-muted: var(--muted);
+   --color-muted-foreground: var(--muted-foreground);
+   --color-accent: var(--accent);
+   --color-accent-foreground: var(--accent-foreground);
+   --color-destructive: var(--destructive);
+   --color-destructive-foreground: var(--destructive-foreground);
+   --color-border: var(--border);
+   --color-input: var(--input);
+   --color-ring: var(--ring);
+}
