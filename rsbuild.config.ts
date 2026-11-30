@@ -13,7 +13,7 @@ export default defineConfig({
    },
    html: {
       title: "Drivora | Car Showroom",
-      favicon: "./public/favicon.ico",
+      favicon: "./public/brand/favicon.svg",
       meta: {
          description: "Drivora showroom to explore the latest and greatest car models.",
       },

@@ -10,9 +10,9 @@ export interface CarCardProps {
 /** Satu kartu katalog; menampilkan aksi "View More" saat hover. */
 export function CarCard({ car, onViewMore }: CarCardProps) {
    const features = [
-      { icon: "/steering-wheel.svg", label: car.transmission },
-      { icon: "/tire.svg", label: car.drive },
-      { icon: "/gas.svg", label: car.mileage },
+      { icon: "/icons/steering-wheel.svg", label: car.transmission },
+      { icon: "/icons/tire.svg", label: car.drive },
+      { icon: "/icons/gas.svg", label: car.mileage },
    ]
 
    return (
@@ -47,7 +47,7 @@ export function CarCard({ car, onViewMore }: CarCardProps) {
             <div className="absolute bottom-0 z-10 hidden w-full group-hover:flex">
                <CustomButton
                   title="View More"
-                  rightIcon="/right-arrow.svg"
+                  rightIcon="/icons/right-arrow.svg"
                   className="w-full rounded-full bg-primary-blue py-[16px]"
                   textClassName="text-white text-[14px] leading-[17px] font-bold"
                   onClick={onViewMore}

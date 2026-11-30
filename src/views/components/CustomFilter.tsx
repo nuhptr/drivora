@@ -31,7 +31,11 @@ export function CustomFilter({ label, options, onChange }: CustomFilterProps) {
                   className="relative flex w-full min-w-[127px] cursor-default items-center justify-between rounded-lg border bg-white px-3 py-2 text-left shadow-md sm:text-sm"
                >
                   <SelectValue className="block truncate" />
-                  <img src="/chevron-up-down.svg" alt="" className="ml-4 size-5 object-contain" />
+                  <img
+                     src="/icons/chevron-up-down.svg"
+                     alt=""
+                     className="ml-4 size-5 object-contain"
+                  />
                </SelectPrimitive.Trigger>
                <SelectPopup alignItemWithTrigger={false} className="max-h-60 p-0 py-1">
                   {items.map((item) => (

@@ -25,7 +25,7 @@ export function CarDetails({ car, isOpen, onClose }: CarDetailsProps) {
                <DialogPrimitive.Popup className="relative flex max-h-[90vh] w-full max-w-lg flex-col gap-5 overflow-y-auto rounded-2xl bg-white p-6 text-left shadow-xl transition-all duration-300 ease-out data-ending-style:scale-95 data-ending-style:opacity-0 data-starting-style:scale-95 data-starting-style:opacity-0">
                   <DialogClose className="absolute top-2 right-2 z-10 w-fit rounded-full bg-primary-blue-100 p-2">
                      <img
-                        src="/close.svg"
+                        src="/icons/close.svg"
                         alt="close"
                         width={20}
                         height={20}

@@ -26,7 +26,7 @@ export function HeroSection({ onExplore }: HeroSectionProps) {
          <div className="flex w-full items-end justify-end xl:h-screen xl:flex-[1.5]">
             <div className="relative z-0 h-[590px] w-[90%] xl:h-full xl:w-full">
                <img
-                  src="/hero.png"
+                  src="/images/hero.png"
                   alt="Hero"
                   className="absolute inset-0 size-full object-contain"
                />
