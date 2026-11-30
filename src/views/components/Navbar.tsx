@@ -9,7 +9,7 @@ export function Navbar() {
          <nav className="mx-auto flex max-w-[1440px] items-center justify-between px-6 py-4 sm:px-16">
             <Link to="/" className="flex-center">
                <img
-                  src="/logo.svg"
+                  src="/brand/logo.svg"
                   alt="Drivora logo"
                   width={118}
                   height={18}

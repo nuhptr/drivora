@@ -1,6 +1,32 @@
+<div align="center">
+
+<img src="public/brand/favicon.svg" alt="Drivora" width="88" />
+
 # Drivora 🚗
 
-Car showroom with search, filters, pagination and a details dialog for every car.
+### Find, book, or rent a car — quickly and easily.
+
+A modern car showroom built with TanStack Router, Rsbuild (Rspack), Tailwind CSS v4, coss UI and nanostores.
+
+[![Bun](https://img.shields.io/badge/Bun-1.3-fbf0df?logo=bun&logoColor=black)](https://bun.sh)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
+[![TanStack Router](https://img.shields.io/badge/TanStack_Router-1.170-FF4154)](https://tanstack.com/router)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Rsbuild](https://img.shields.io/badge/Rsbuild-2.3-00B3A4)](https://rsbuild.rs)
+
+![Drivora preview](public/images/hero.png)
+
+</div>
+
+## Overview
+
+Drivora is a single-page car showroom with:
+
+- Search by manufacturer (autocomplete) and model
+- Filters for fuel type and production year
+- Paginated catalogue with a "Show More" action
+- A details dialog with full specifications and multiple car angles
+- Free, key-less car data from fueleconomy.gov and renders from imagin.studio
 
 ## Tech stack
 

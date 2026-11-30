@@ -14,7 +14,7 @@ function SearchButton({ className }: { readonly className: string }) {
    return (
       <button type="submit" className={`z-10 -ml-4 ${className}`}>
          <img
-            src="/magnifying-glass.svg"
+            src="/icons/magnifying-glass.svg"
             alt="Search"
             width={40}
             height={40}
@@ -49,7 +49,7 @@ export function SearchBar({ search }: SearchBarProps) {
             <SearchButton className="sm:hidden" />
          </div>
          <div className="relative flex flex-1 items-center justify-start max-sm:w-full">
-            <img src="/model-icon.png" alt="Model" className="absolute ml-4 size-5" />
+            <img src="/icons/model-icon.png" alt="Model" className="absolute ml-4 size-5" />
             <input
                type="text"
                name="model"

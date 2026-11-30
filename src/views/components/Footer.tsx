@@ -15,7 +15,7 @@ export function Footer({ brand, links }: FooterProps) {
          <div className="flex flex-wrap justify-between gap-5 px-6 py-10 max-md:flex-col sm:px-16">
             <div className="flex flex-col items-start justify-start gap-6">
                <img
-                  src="/logo.svg"
+                  src="/brand/logo.svg"
                   alt={`${brand.name} logo`}
                   width={118}
                   height={18}

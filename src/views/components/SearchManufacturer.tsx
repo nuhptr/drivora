@@ -26,7 +26,13 @@ export function SearchManufacturer({
          <Autocomplete items={manufacturers} value={value} onValueChange={onValueChange}>
             <div className="relative w-full">
                <AutocompleteTrigger className="absolute top-[14px] z-10">
-                  <img src="/car-logo.svg" alt="Car Logo" width={20} height={20} className="ml-4" />
+                  <img
+                     src="/icons/car-logo.svg"
+                     alt="Car Logo"
+                     width={20}
+                     height={20}
+                     className="ml-4"
+                  />
                </AutocompleteTrigger>
                <AutocompletePrimitive.Input
                   placeholder="Volkswagen"
