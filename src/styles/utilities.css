@@ -1,0 +1,29 @@
+/* Utilitas layout bersama dan gambar latar. */
+
+@utility max-width {
+   @apply mx-auto max-w-360;
+}
+
+@utility padding-x {
+   @apply px-6 sm:px-16;
+}
+
+@utility padding-y {
+   @apply py-4;
+}
+
+@utility flex-center {
+   @apply flex items-center justify-center;
+}
+
+@utility flex-between {
+   @apply flex items-center justify-between;
+}
+
+@utility bg-pattern {
+   background-image: url("/pattern.png");
+}
+
+@utility bg-hero-bg {
+   background-image: url("/hero-bg.png");
+}

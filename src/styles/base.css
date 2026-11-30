@@ -1,0 +1,18 @@
+/* Lapisan base: mengembalikan default preflight Tailwind v3 yang dipakai UI asli. */
+
+@layer base {
+   *,
+   ::before,
+   ::after {
+      border-color: var(--color-gray-200);
+   }
+
+   input::placeholder {
+      color: var(--color-gray-400);
+   }
+
+   button:not(:disabled),
+   [role="button"]:not(:disabled) {
+      cursor: pointer;
+   }
+}
